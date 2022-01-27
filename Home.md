@@ -1,6 +1,6 @@
 Welcome to the _object-extraction-and-person-re-identification_ wiki!
 
-references
+references:
 
 - https://paperswithcode.com/task/object-detection
 - https://paperswithcode.com/paper/context-aware-cnns-for-person-head-detection
@@ -16,4 +16,8 @@ references
 - https://medium.com/@cindy.trinh.sridykhan/a-tour-of-video-object-tracking-part-ii-single-object-tracking-708261304ea7
 - https://learnopencv.com/object-tracking-using-opencv-cpp-python/
 - https://prints.vicos.si/publications/400
+
+references used:
+- https://prints.vicos.si/publications/400
+- https://arxiv.org/abs/2103.16556
 
