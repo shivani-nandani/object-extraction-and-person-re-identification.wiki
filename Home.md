@@ -22,3 +22,4 @@ references used:
 - https://arxiv.org/abs/2103.16556
 - https://github.com/visionml/pytracking
 - https://github.com/SysCV/pcan
+- https://towardsdatascience.com/real-time-image-segmentation-using-5-lines-of-code-7c480abdb835
