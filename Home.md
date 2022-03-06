@@ -27,3 +27,5 @@ references used:
 - https://github.com/YunYang1994/TensorFlow2.0-Examples/tree/master/4-Object_Detection/YOLOV3
 - https://yunyang1994.gitee.io/2018/12/28/YOLOv3-%E7%AE%97%E6%B3%95%E7%9A%84%E4%B8%80%E7%82%B9%E7%90%86%E8%A7%A3/
 - https://pyimagesearch.com/2018/11/12/yolo-object-detection-with-opencv/
+- https://link.springer.com/content/pdf/10.1007/s11227-020-03409-5.pdf
+- https://arxiv.org/pdf/2201.04806.pdf
