@@ -29,3 +29,11 @@ references used:
 - https://pyimagesearch.com/2018/11/12/yolo-object-detection-with-opencv/
 - https://link.springer.com/content/pdf/10.1007/s11227-020-03409-5.pdf
 - https://arxiv.org/pdf/2201.04806.pdf
+
+cloth changing reID papers:
+- https://arxiv.org/pdf/2109.03702.pdf
+- https://openaccess.thecvf.com/content/CVPR2021/papers/Hong_Fine-Grained_Shape-Appearance_Mutual_Learning_for_Cloth-Changing_Person_Re-Identification_CVPR_2021_paper.pdf
+- https://arxiv.org/pdf/2107.11522.pdf
+- https://github.com/skmatz/prcc-pytorch
+- https://github.com/shuxjweb/pixel_sampling
+- https://github.com/jinx-USTC/GI-ReID
